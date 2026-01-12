@@ -1,0 +1,26 @@
+# Chaves e Configurações
+.env
+__pycache__/
+*.pyc
+
+# Ficheiros Temporários de Áudio
+*.mp3
+*.wav
+mic_input.wav
+audio_temp.mp3
+resp.mp3
+
+# Modelos e Ambiente Virtual
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Whisper Models (Caso sejam baixados na pasta do projeto)
+*.pt
+
+# Sistema
+.DS_Store
+Thumbs.db
